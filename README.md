@@ -14,3 +14,5 @@
 ![eBPF](https://img.shields.io/badge/eBPF-000000?style=for-the-badge&logo=ebpf&logoColor=white)
 ![Linux](https://img.shields.io/badge/LINUX-000000?style=for-the-badge&logo=linux&logoColor=white)
 ![Juniper](https://img.shields.io/badge/JUNIPER-000000?style=for-the-badge&logo=junipernetworks&logoColor=white)
+
+[![Telegram](https://img.shields.io/badge/TELEGRAM%20%2F%20WORK-000000?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/clouddonateboss)
